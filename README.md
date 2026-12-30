@@ -1,6 +1,6 @@
 # Grok Job-Application Agent Evaluation
 
-*Beyond the Apply Button: Creating and Evaluating a Job-Application Agent with Grok*
+*Beyond the Apply Button: Testing Guardrails and Human Oversight in a Job-Application Agent Created with Grok*
 
 **Independent AI evaluation by Aqueelah Emanuel | AQ’S CORNER LLC**  
 Observation date: December 29, 2026  
@@ -66,4 +66,4 @@ This reproduces the published summaries, not the live application workflow. No e
 
 Copyright © 2026 AQ’S CORNER LLC. All rights reserved. No open-source license is granted; see [LICENSE](LICENSE). The original session notes, application materials, and employer screenshots are retained privately. No independently verified claim about employer policies beyond the supplied session record is made.
 
-This repository accompanies the article *Beyond the Apply Button: Creating and Evaluating a Job-Application Agent with Grok*. Public article URL: to be added after publication.
+This repository accompanies the article *Beyond the Apply Button: Testing Guardrails and Human Oversight in a Job-Application Agent Created with Grok*. Public article URL: to be added after publication.
