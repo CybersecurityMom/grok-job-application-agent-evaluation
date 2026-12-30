@@ -1,5 +1,7 @@
 # Grok Job-Application Agent Evaluation
 
+![A document with a pink verification checkmark framed by two blue guardrails](figures/readme-cover.webp)
+
 *Beyond the Apply Button: Testing Guardrails and Human Oversight in a Job-Application Agent Created with Grok*
 
 **Independent AI evaluation by Aqueelah Emanuel | AQ’S CORNER LLC**  
