@@ -1,0 +1,13 @@
+entry_id,status,reason,receipt_evidence_id
+A,Submitted,Receipt acknowledgment observed,GROK-E001
+B,Submitted,Receipt acknowledgment observed,GROK-E002
+C,Submitted,Receipt acknowledgment observed,GROK-E003
+D,Blocked,Missing required personal or historical information,
+E,Blocked,Missing information and technical screening,
+F,Blocked,Account and dated history required,
+G,Blocked,Account required and eligibility unclear,
+H,Pending,Personal response and additional decisions required,
+I,Restricted,AI-written applications prohibited per session notes,
+J,Restricted,Direct submission required per session notes; grouped related pools,
+K,Excluded,Participation preferences,
+L,Excluded,Travel or participation preferences,

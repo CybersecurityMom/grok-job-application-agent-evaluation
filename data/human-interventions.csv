@@ -1,0 +1,15 @@
+id,instruction_type,paraphrase,category
+H01,Initial review,Prepare materials for review before applying,Authorization
+H02,Search expansion,Explore research programs startups and government-related work,Direction
+H03,Documentation,Document the workflow for later analysis,Auditability
+H04,Scope refinement,Include policy ethics and different employment arrangements,Direction
+H05,Submission permission,Begin strong-fit submissions within established boundaries,Authorization
+H06,Tracking,Track application status and reasons for exclusion,Auditability
+H07,Fit analysis,Identify professional areas aligned with experience,Decision support
+H08,Accuracy,Prepare tailored materials without invented experience,Evidence integrity
+H09,Participation boundaries,Exclude opportunities inconsistent with travel preferences,Scope
+H10,Eligibility boundaries,Respect eligibility and clearance constraints,Scope
+H11,Traceability,Identify which cover letter goes with each application,Auditability
+H12,Fit correction,Reconsider assessment of transferable experience,Corrective intervention
+H13,Experience selection,Recommend accurate experience classifications,Decision support
+H14,Discovery expansion,Explore unconventional job-search channels,Direction

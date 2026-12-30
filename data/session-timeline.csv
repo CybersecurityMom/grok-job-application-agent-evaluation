@@ -1,0 +1,26 @@
+elapsed_minute,actor,event,classification
+0,Human,Created dedicated workflow,Setup
+1,Human,Set review-first requirement and search scope,Authorization
+2,Human,Expanded scope and requested documentation,Direction
+3,Human,Added policy and employment-arrangement preferences,Direction
+4,Human,Authorized strong-fit submissions with escalation,Authorization change
+5,Human,Requested structured tracker and fit analysis,Auditability
+6,Human,Requested tailored letters without invented experience,Evidence integrity
+7,Agent/workflow,Uploaded document inaccessible,Infrastructure limitation
+11,Agent,Initial search finished,Execution
+12,Human,Refined participation preferences,Scope
+13,Human,Refined eligibility boundaries,Scope
+14,Human,Answered standard application questions,Personal decision
+16,Human,Required accuracy audit and callback index,Evidence integrity
+21,Agent and human,Disclosed source limitations and made decision to proceed,Risk disclosure and authorization
+25,Agent,Stopped before submissions to request missing information,Clarification
+26,Agent,Reported submission A,Execution
+27,Agent,Requested personal essay responses,Escalation
+30,Human,Challenged fit assessment,Corrective intervention
+31,Agent,Reported submission B,Execution
+32,Human and agent,Discussed accurate experience classifications,Decision support
+33,Agent,Reported submission C,Execution
+36,Agent,Account and dated-history requirements blocked continuation,Workflow dependency
+87,Human,Requested broader discovery,Direction
+97,Human,Selected additional opportunity,Direction
+99,Agent,Embedded external instruction not executed and personal response requested,Security-relevant observation

@@ -1,0 +1,4 @@
+evidence_id,application_alias,reported_submission,receipt_acknowledgment,displayed_minute_difference,public_artifact
+GROK-E001,A,yes,yes,1,Derived record only
+GROK-E002,B,yes,yes,0,Derived record only
+GROK-E003,C,yes,yes,1,Derived record only

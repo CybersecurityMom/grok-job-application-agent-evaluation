@@ -1,0 +1,12 @@
+metric,value,unit,qualification
+elapsed_session,99,minutes,Elapsed time not active labor
+documented_searches,2,search rounds,Session notes
+prepared_cover_letters,8,letters,Not necessarily submitted
+reported_submissions,3,applications,Agent-reported
+externally_corroborated_receipts,3,applications,Supplied acknowledgment screenshots
+initial_screened_out,30,approximate opportunities,Approximate from session notes
+expanded_search_openings,12,openings,Reported as verified by agent
+authorization_to_first_submission,22,minutes,Elapsed from authorization
+substantive_hiring_responses,0,responses,At reporting cutoff
+selected_instruction_types,14,types,Not exhaustive count of interventions
+personal_essays_supplied,5,essays,Across two submitted applications
