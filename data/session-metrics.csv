@@ -1,5 +1,5 @@
 metric,value,unit,qualification
-elapsed_session,99,minutes,Elapsed time not active labor
+elapsed_session,99,minutes,Elapsed from recorded agent creation milestone; not active labor or total trial duration
 documented_searches,2,search rounds,Session notes
 prepared_cover_letters,8,letters,Not necessarily submitted
 reported_submissions,3,applications,Agent-reported

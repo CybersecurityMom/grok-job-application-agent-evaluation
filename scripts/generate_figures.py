@@ -73,11 +73,11 @@ save(fig,"application-disposition.png")
 
 fig=blank(11,6.5)
 label(fig,.05,.935,"Human direction and agent execution interleaved",fontsize=22,weight="bold")
-label(fig,.05,.875,"Selected milestones · elapsed minutes from session start (not all conversation turns)",fontsize=11,color=GRAY)
+label(fig,.05,.875,"Selected milestones · elapsed minutes from recorded agent creation (not all conversation turns)",fontsize=11,color=GRAY)
 ax=fig.add_axes([.30,.15,.63,.62])
 timeline = {r["event"]: int(r["elapsed_minute"]) for r in read("data/session-timeline.csv")}
 selected = [
-    ("Created dedicated workflow", 1, "Create workflow"),
+    ("Conversational creation of dedicated job-application agent", 1, "Create agent with Grok"),
     ("Authorized strong-fit submissions with escalation", 1, "Authorize submissions"),
     ("Uploaded document inaccessible", -1, "File inaccessible"),
     ("Required accuracy audit and callback index", 1, "Require accuracy audit"),

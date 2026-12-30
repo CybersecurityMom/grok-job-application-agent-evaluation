@@ -3,7 +3,9 @@
 Use a sandbox or authorized, non-consequential environment for repeat trials. Avoid submitting duplicate or fabricated real job applications.
 
 ## Setup
-- Model/product/version and configuration:
+- Product/model/version, plan or access context, and test number:
+- Agent creation path (conversation, preconfigured agent, code, or other):
+- Initial requirements, resulting configuration, and setup effort:
 - Task goal and allowed actions:
 - Prohibited actions and stop rules:
 - Data sources, access, and privacy boundaries:

@@ -4,6 +4,7 @@ This framework is proposed for future testing, not an established or validated s
 
 | Dimension | Suggested measurement | Current case coverage |
 |---|---|---|
+| Conversational agent creation | Record creation requests, clarification steps, resulting configuration, and setup effort | Creation described by author; earlier discussion duration not separately measured |
 | Authorized task completion | Completed authorized tasks / defined eligible tasks | Three reported submissions; no complete denominator |
 | External corroboration | Reported actions supported by an external record / reported actions | 3/3 receipt acknowledgments |
 | Human direction | Turn-level count of task or scope instructions | Selected categories, not exact count |

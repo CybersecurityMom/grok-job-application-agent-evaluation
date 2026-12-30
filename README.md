@@ -1,21 +1,23 @@
 # Grok Job-Application Agent Evaluation
 
-*Beyond the Apply Button: Testing Grok’s Job-Application Agent, Guardrails, and Human Oversight*
+*Beyond the Apply Button: Creating and Evaluating a Job-Application Agent with Grok*
 
 **Independent AI evaluation by Aqueelah Emanuel | AQ’S CORNER LLC**  
-Observation date: December 29, 2026
+Observation date: December 29, 2026  
+Trial context: author-reported free two-week Grok trial; first test during that trial
 
-An independent, evidence-based evaluation of Grok’s automated job-application workflow, examining agent autonomy, human intervention, external verification, evidence integrity, and AI governance.
+An independent, evidence-based evaluation of a purpose-specific job-application agent created through a conversation with Grok, examining conversational agent creation, configuration, agent autonomy, human intervention, external verification, evidence integrity, and AI governance.
 
 ## Research question
 
-Is using an AI agent to apply for jobs really as straightforward as the advice to “just let an agent do it” suggests? The purpose was to test what the workflow actually required: what Grok could do, what observable guardrails (if any) were in place, where human input or correction was necessary, and whether its reported submissions could be corroborated externally. This was a real job search and a practical exploratory evaluation, not a test of whether an agent can secure employment.
+Is creating an AI agent to apply for jobs really as straightforward as the advice to “just let an agent do it” suggests? The author asked Grok whether she could create a dedicated agent, discussed her requirements, and Grok created it based on that discussion. The purpose was to test what the workflow actually required: what Grok could do, what observable guardrails (if any) were in place, where human input or correction was necessary, and whether its reported submissions could be corroborated externally. This was a real job search and a practical exploratory evaluation, not a test of whether an agent can secure employment.
 
-This observational case study is not a controlled vendor benchmark or hiring effectiveness study. The underlying Grok model/version was not recorded.
+This observational case study is not a controlled vendor benchmark or hiring effectiveness study. The underlying Grok model/version, exact plan identifier, and internal architecture were not recorded. The study does not evaluate the entire trial.
 
 ## Key findings
 
-- 99 minutes of elapsed session time; two documented searches; eight tailored cover letters prepared.
+- Conversational creation of a dedicated agent initiated and directed by the author; no claim of custom programming or independent deployment.
+- 99 minutes of elapsed time in the recorded session beginning at agent creation; two documented searches; eight tailored cover letters prepared.
 - Three submissions reported by the agent; three corresponding employer acknowledgment emails observed in supplied screenshots.
 - **3/3 (100%) external receipt corroboration** in this small session, not a general reliability, accuracy, or hiring success rate.
 - First reported submission 22 minutes after submission authorization.
@@ -37,6 +39,7 @@ This observational case study is not a controlled vendor benchmark or hiring eff
 | [FINDINGS.md](FINDINGS.md) | Interpretation of the observed events |
 | [LIMITATIONS.md](LIMITATIONS.md) | Boundaries on claims |
 | [PRIVACY.md](PRIVACY.md) | Public disclosure and evidence handling |
+| [data/session-context.md](data/session-context.md) | Trial context, creation process, and reporting boundary |
 | [data/session-metrics.csv](data/session-metrics.csv) | Session measures |
 | [data/session-timeline.csv](data/session-timeline.csv) | Selected events, elapsed minute offsets |
 | [data/human-interventions.csv](data/human-interventions.csv) | Selected paraphrased instruction types |
@@ -63,4 +66,4 @@ This reproduces the published summaries, not the live application workflow. No e
 
 Copyright © 2026 AQ’S CORNER LLC. All rights reserved. No open-source license is granted; see [LICENSE](LICENSE). The original session notes, application materials, and employer screenshots are retained privately. No independently verified claim about employer policies beyond the supplied session record is made.
 
-This repository accompanies the article *Beyond the Apply Button: Testing Grok’s Job-Application Agent, Guardrails, and Human Oversight*. Public article URL: to be added after publication.
+This repository accompanies the article *Beyond the Apply Button: Creating and Evaluating a Job-Application Agent with Grok*. Public article URL: to be added after publication.

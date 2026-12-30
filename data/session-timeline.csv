@@ -1,5 +1,5 @@
 elapsed_minute,actor,event,classification
-0,Human,Created dedicated workflow,Setup
+0,Human and Grok,Conversational creation of dedicated job-application agent,Setup
 1,Human,Set review-first requirement and search scope,Authorization
 2,Human,Expanded scope and requested documentation,Direction
 3,Human,Added policy and employment-arrangement preferences,Direction

@@ -1,8 +1,8 @@
 # Limitations
 
-- One real-world session, one user, no comparable repeated trials, no manual or competing-agent baseline.
-- Unknown exact Grok model/version and internal orchestration.
-- Elapsed time is not active labor; no defensible numerical time-savings estimate.
+- First test during the author-reported free two-week trial: one real-world session, one user, no comparable repeated trials, no manual or competing-agent baseline. This is not a full-trial or subscription-tier evaluation.
+- Unknown exact Grok model/version, product-plan identifier, and internal orchestration. Conversational agent creation does not demonstrate a custom-coded agent, independent deployment, or particular architecture.
+- The 99 minutes are elapsed time from the recorded creation milestone, not active labor or total duration of any prior setup discussion; no defensible numerical time-savings estimate.
 - The fourteen selected instruction types are not a complete intervention count. No rate or correction proportion is derived from them.
 - Counts from searches, cover letters, submissions and selected tracker rows have different populations. Do not calculate a general application conversion or agent success rate.
 - Acknowledgment screenshots corroborate three reported application receipts; they are not full email-header or employer-system authentication, nor inspection of submitted fields.
